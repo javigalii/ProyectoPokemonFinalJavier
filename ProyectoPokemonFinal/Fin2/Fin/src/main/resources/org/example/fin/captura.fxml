@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.image.*?>
+<?import javafx.scene.layout.*?>
+
+<AnchorPane prefHeight="539.0" prefWidth="478.0" style="-fx-background-size: 475;" stylesheets="@css/imgfondoCaptura.css" xmlns="http://javafx.com/javafx/17.0.12" xmlns:fx="http://javafx.com/fxml/1" fx:controller="org.example.fin.CapturaController">
+
+
+    <ImageView fx:id="imgPokemon" fitHeight="191.0" fitWidth="200" layoutX="139.0" layoutY="14.0" preserveRatio="true" />
+    <TextArea fx:id="outputArea" editable="false" layoutX="54.0" layoutY="351.0" prefHeight="116.0" prefWidth="370.0" wrapText="true" AnchorPane.bottomAnchor="72.0" AnchorPane.leftAnchor="54.0" AnchorPane.rightAnchor="54.0" AnchorPane.topAnchor="351.0" />
+    <children>
+        <VBox alignment="CENTER" spacing="20" AnchorPane.bottomAnchor="10" AnchorPane.leftAnchor="10" AnchorPane.rightAnchor="10" AnchorPane.topAnchor="10">
+            <Label fx:id="lblPokemon" style=" -fx-font-size: 30px; -fx-font-weight: bold; -fx-text-fill: #222222; -fx-background-color: white; -fx-padding: 8px; -fx-background-radius: 4px;" text="Pokémon" />
+            <Button fx:id="btnCapturar" prefWidth="120" text="Capturar" />
+        </VBox>
+    </children>
+    <Button fx:id="btnVolverCaptura" layoutX="182.0" layoutY="500.0" mnemonicParsing="false" onAction="#onVolverCaptura" style="-fx-background-color: #B39ADB;" text="Volver al menu" />
+</AnchorPane>

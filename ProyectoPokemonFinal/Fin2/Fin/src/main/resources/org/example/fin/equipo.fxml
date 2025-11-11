@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.image.*?>
+<?import javafx.scene.layout.*?>
+
+<AnchorPane prefHeight="420.0" prefWidth="572.0" stylesheets="@css/imagenfondoEquipo.css" xmlns="http://javafx.com/javafx/17.0.12" xmlns:fx="http://javafx.com/fxml/1" fx:controller="org.example.fin.MiEquipoController">
+    <TableView fx:id="tblMiEquipo" onMouseClicked="#callbackTablaEquipo" prefHeight="173.0" prefWidth="552.0" AnchorPane.bottomAnchor="237.0" AnchorPane.leftAnchor="10" AnchorPane.rightAnchor="10" AnchorPane.topAnchor="10">
+        <columns>
+            <TableColumn fx:id="colId" prefWidth="60" text="ID" />
+            <TableColumn fx:id="colNombre" prefWidth="150" text="Nombre" />
+            <TableColumn fx:id="colTipo" prefWidth="100" text="Tipo" />
+            <TableColumn fx:id="colHp" prefWidth="80" text="HP" />
+            <TableColumn fx:id="colAttack" prefWidth="80" text="Attack" />
+            <TableColumn fx:id="colDefense" prefWidth="80" text="Defense" />
+        </columns>
+    </TableView>
+    <ImageView fx:id="imgPokemon" fitHeight="173.0" fitWidth="204.0" layoutX="184.0" layoutY="193.0" preserveRatio="true" style="-fx-border-color: gray;" />
+
+    <Button fx:id="btnEliminarEquipo" alignment="CENTER" contentDisplay="CENTER" layoutX="230.0" layoutY="381.0" onAction="#callbackEliminarEquipo" style="-fx-background-color: #DB2A2A;" text="Eliminar Pokémon" AnchorPane.bottomAnchor="14.0" AnchorPane.leftAnchor="230.0" />
+    <Button fx:id="btnVolverEquipo" layoutX="14.0" layoutY="381.0" mnemonicParsing="false" onAction="#onVolverEquipo" style="-fx-background-color: #B39ADB;" text="Volver al menu" />
+
+</AnchorPane>

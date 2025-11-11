@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<VBox alignment="CENTER" prefHeight="430.0" prefWidth="333.0" spacing="15" style="-fx-background-color: #f5f5f5; -fx-padding: 30; -fx-background-size: 650; -fx-background-position: 1140;" stylesheets="@css/imagenfondoMenuu.css" xmlns="http://javafx.com/javafx/17.0.12" xmlns:fx="http://javafx.com/fxml/1" fx:controller="org.example.fin.HelloController">
+
+
+    <Label fx:id="lblPokemon" style="-fx-font-size: 20px; -fx-font-weight: bold; -fx-text-fill: #222222; -fx-background-color: #E0BF90; -fx-padding: 8px; -fx-background-radius: 4px;" text="¿QUÉ TE APETECE HACER?" />
+
+
+    <Button fx:id="btnCombatir" onAction="#onCombatir" prefHeight="40" prefWidth="200" style="-fx-background-color: #BF62DE;" text="Combatir" />
+    <Button fx:id="btnMiEquipo" onAction="#onMiEquipo" prefHeight="40" prefWidth="200" style="-fx-background-color: #627DDE;" text="Mi equipo" />
+    <Button fx:id="btnPokedex" onAction="#onPokedex" prefHeight="40" prefWidth="200" style="-fx-background-color: #67E009;" text="Pokedex" />
+   <Button fx:id="btnCaptura" onAction="#onCaptura" prefHeight="40" prefWidth="200" style="-fx-background-color: #E0D00A;" text="Captura" />
+    <Button fx:id="btnVolverLogin" layoutX="14.0" layoutY="277.0" mnemonicParsing="false" onAction="#onVolverLogin" style="-fx-background-color: #B39ADB;" text="Volver al login" />
+
+</VBox>

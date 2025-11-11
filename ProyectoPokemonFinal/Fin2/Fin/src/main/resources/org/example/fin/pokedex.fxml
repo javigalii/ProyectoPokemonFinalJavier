@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.*?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.image.*?>
+<?import javafx.scene.layout.*?>
+
+<AnchorPane prefHeight="459.0" prefWidth="625.0" style="-fx-background-size: 660;" stylesheets="@css/imagenfondoPokedex.css" xmlns="http://javafx.com/javafx/17.0.12" xmlns:fx="http://javafx.com/fxml/1" fx:controller="org.example.fin.PokedexController">
+    <padding>
+        <Insets bottom="20.0" left="20.0" right="20.0" top="20.0" />
+    </padding>
+    <children>
+        <TableView fx:id="tblPokemons" layoutX="30.0" layoutY="127.0" onMouseReleased="#callbackTabla" prefHeight="267.0" prefWidth="262.0">
+            <columns>
+                <TableColumn fx:id="colId" prefWidth="75.0" text="id" />
+                <TableColumn fx:id="colNombre" prefWidth="186.39997100830078" text="nombre" />
+                <TableColumn fx:id="colTipo" prefWidth="130.4000244140625" text="tipo" />
+                <TableColumn fx:id="colHp" prefWidth="55.0" text="hp" />
+                <TableColumn fx:id="colAttack" prefWidth="68.0" text="attack" />
+                <TableColumn fx:id="colDefense" prefWidth="68.0" text="defense" />
+            </columns>
+        </TableView>
+        <HBox alignment="CENTER" layoutX="-11.0" layoutY="394.0" prefHeight="31.0" prefWidth="363.0">
+            <children>
+                <TextField fx:id="txtId" alignment="CENTER" editable="false" promptText="id" />
+                <TextField fx:id="txtNombre" alignment="CENTER" promptText="nombre" />
+                <TextField fx:id="txtTipo" alignment="TOP_CENTER" promptText="tipo" />
+                <TextField fx:id="txtHp" alignment="CENTER" promptText="hp" />
+                <TextField fx:id="txtAttack" alignment="CENTER" promptText="attack" />
+                <TextField fx:id="txtDefense" alignment="CENTER" promptText="defense" />
+            </children>
+        </HBox>
+        <ImageView fx:id="imgPokemon" fitHeight="288.0" fitWidth="244.0" layoutX="384.0" layoutY="140.0" preserveRatio="true" style="-fx-border-color: gray;" />
+        <HBox alignment="CENTER" layoutX="6.0" layoutY="428.0" prefHeight="25.0" prefWidth="244.0">
+            <children>
+                <Button fx:id="btnLimpiar" mnemonicParsing="false" onAction="#callbackLimpiar" style="-fx-background-color: #DCCE44;" text="Limpiar" />
+                <Button fx:id="btnAnadir" mnemonicParsing="false" onAction="#callbackAnadir" style="-fx-background-color: #DCCE44;" text="Añadir" />
+                <Button fx:id="btnAcualizar" mnemonicParsing="false" onAction="#callbackActualizar" style="-fx-background-color: #DCCE44;" text="Actualizar" />
+                <Button fx:id="btnBorrar" mnemonicParsing="false" onAction="#callbackBorrar" style="-fx-background-color: #DCCE44;" text="Borrar" />
+            </children>
+        </HBox>
+      <Button fx:id="btnAnadirEquipo" layoutX="250.0" layoutY="428.0" mnemonicParsing="false" onAction="#callbackAnadirEquipo" style="-fx-background-color: #0BDB15;" text="Añardir al equipo" />
+      <Button fx:id="btnVolverPokedex" layoutX="506.0" layoutY="441.0" mnemonicParsing="false" onAction="#onVolverPokedex" style="-fx-background-color: #B39ADB;" text="Volver al menu" />
+    </children>
+</AnchorPane>

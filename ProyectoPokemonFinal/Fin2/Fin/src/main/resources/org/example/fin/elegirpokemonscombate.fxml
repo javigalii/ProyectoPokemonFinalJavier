@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.image.*?>
+<?import javafx.scene.layout.*?>
+
+<AnchorPane prefHeight="506.0" prefWidth="1184.0" stylesheets="@css/imagenfondoElegirPokemonCombate.css" xmlns="http://javafx.com/javafx/17.0.12" xmlns:fx="http://javafx.com/fxml/1" fx:controller="org.example.fin.ElegirPokemonsCombateController">
+
+   <children>
+      <!-- Tus tablas y botones -->
+      <TextField fx:id="txtMisPokemons" alignment="CENTER" editable="false" layoutX="214.0" layoutY="14.0" text="Mis Pokemons" />
+      <TextField fx:id="txtEnemigos" alignment="CENTER" editable="false" layoutX="803.0" layoutY="13.0" text="Pokemons para combatir" />
+
+      <TableView fx:id="tblMiEquipo2" layoutX="12.0" layoutY="48.0" onMouseClicked="#callbackTablaMiEquipo" prefHeight="172.0" prefWidth="552.0">
+         <columns>
+            <TableColumn fx:id="colId2" prefWidth="60" text="ID" />
+            <TableColumn fx:id="colNombre2" prefWidth="150" text="Nombre" />
+            <TableColumn fx:id="colTipo2" prefWidth="100" text="Tipo" />
+            <TableColumn fx:id="colHp2" prefWidth="80" text="HP" />
+            <TableColumn fx:id="colAttack2" prefWidth="80" text="Attack" />
+            <TableColumn fx:id="colDefense2" prefWidth="80" text="Defense" />
+         </columns>
+      </TableView>
+
+      <TableView fx:id="tblEnemigos" layoutX="610.0" layoutY="48.0" onMouseClicked="#callbackTablaEnemigos" prefHeight="172.0" prefWidth="552.0">
+         <columns>
+            <TableColumn fx:id="colId1" prefWidth="60" text="ID" />
+            <TableColumn fx:id="colNombre1" prefWidth="150" text="Nombre" />
+            <TableColumn fx:id="colTipo1" prefWidth="100" text="Tipo" />
+            <TableColumn fx:id="colHp1" prefWidth="80" text="HP" />
+            <TableColumn fx:id="colAttack1" prefWidth="80" text="Attack" />
+            <TableColumn fx:id="colDefense1" prefWidth="80" text="Defense" />
+         </columns>
+      </TableView>
+
+      <ComboBox fx:id="pokemon1ComboBox" layoutX="12.0" layoutY="220.0" />
+      <ComboBox fx:id="pokemon2ComboBox" layoutX="609.0" layoutY="220.0" />
+
+
+      <!-- Imagen de Mi Pokémon -->
+      <ImageView fx:id="imgMiPokemon" fitHeight="215.0" fitWidth="206.0" layoutX="185.0" layoutY="242.0" preserveRatio="true" smooth="true" style="-fx-border-color: gray; -fx-border-width: 1;" />
+
+      <!-- Imagen del Pokémon Enemigo -->
+      <ImageView fx:id="imgEnemigo" fitHeight="215.0" fitWidth="249.0" layoutX="762.0" layoutY="242.0" preserveRatio="true" smooth="true" style="-fx-border-color: gray; -fx-border-width: 1;" />
+
+      <!-- Botones -->
+      <Button fx:id="btnMiPokemon" layoutX="247.0" layoutY="467.0" onAction="#onMiPokemon" style="-fx-background-color: #90E0C8;" text="Mi Pokémon" />
+      <Button fx:id="btnPokemonEnemigo" layoutX="829.0" layoutY="467.0" onAction="#onPokemonEnemigo" style="-fx-background-color: #DE6C62;" text="Pokémon Enemigo" />
+      <Button fx:id="btnEmpezarPelea" layoutX="528.0" layoutY="396.0" onAction="#onCombate" style="-fx-background-color: #DBC90B;" text="Empezar la pelea" />
+      <Button fx:id="btnVolverCombate" layoutX="14.0" layoutY="467.0" onAction="#onVolverCombate" style="-fx-background-color: #B39ADB;" text="Volver al menú" />
+   </children>
+</AnchorPane>

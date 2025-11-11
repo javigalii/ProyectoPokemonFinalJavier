@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.*?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.image.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.text.*?>
+
+<AnchorPane prefHeight="499.0" prefWidth="842.0" stylesheets="@css/imagenfondoCombate.css" xmlns="http://javafx.com/javafx/17.0.12" xmlns:fx="http://javafx.com/fxml/1" fx:controller="org.example.fin.CombateController">
+
+    <children>
+            <Button fx:id="attackButton" layoutX="81.0" layoutY="422.0" onAction="#onAttack" prefWidth="100" style="-fx-background-color: #90E0C8;" text="Atacar" />
+            <Button fx:id="defenseButton" layoutX="217.0" layoutY="422.0" onAction="#onDefend" prefWidth="100" style="-fx-background-color: #90E0C8;" text="Defender" />
+            <Button fx:id="enemyAttackButton" layoutX="570.0" layoutY="422.0" onAction="#onEnemyAttack" prefWidth="114" style="-fx-background-color: #DE6C62;" text="Enemigo Atacar" />
+            <Button fx:id="enemyDefenseButton" layoutX="697.0" layoutY="422.0" onAction="#onEnemyDefend" prefWidth="129" style="-fx-background-color: #DE6C62;" text="Enemigo Defender" />
+              <ImageView fx:id="pokemon1ImageView" fitHeight="152.0" fitWidth="169.0" layoutX="162.0" layoutY="243.0" pickOnBounds="true" preserveRatio="true" />
+                  <ImageView fx:id="pokemon2ImageView" fitHeight="152.0" fitWidth="169.0" layoutX="577.0" layoutY="232.0" pickOnBounds="true" preserveRatio="true" />
+              <Label fx:id="pokemon1NameLabel" layoutY="282.0" prefHeight="47.0" prefWidth="129.0" style="-fx-font-weight: bold;" text="Pokémon 1" textFill="WHITE">
+         <font>
+            <Font size="22.0" />
+         </font>
+      </Label>
+              <Label fx:id="pokemon1HpLabel" layoutX="26.0" layoutY="320.0" prefHeight="33.0" prefWidth="85.0" style="-fx-font-weight: bold;" text="HP: 100" textFill="WHITE">
+         <font>
+            <Font size="19.0" />
+         </font>
+      </Label>
+              <Label fx:id="pokemon2NameLabel" layoutX="746.0" layoutY="289.0" prefHeight="33.0" prefWidth="129.0" style="-fx-font-weight: bold;" text="Pokémon 2" textFill="WHITE">
+         <font>
+            <Font size="22.0" />
+         </font>
+      </Label>
+              <Label fx:id="pokemon2HpLabel" layoutX="794.0" layoutY="323.0" style="-fx-font-weight: bold;" text="HP: 100" textFill="WHITE">
+         <font>
+            <Font size="19.0" />
+         </font>
+      </Label>
+
+                                <!-- Área de texto de salida -->
+        <TextArea fx:id="outputArea" editable="false" layoutX="308.0" layoutY="77.0" prefHeight="135.0" prefWidth="272.0" style="-fx-font-weight: bold;" wrapText="true">
+         <font>
+            <Font size="14.0" />
+         </font></TextArea>
+    </children>
+
+    <padding>
+        <Insets bottom="10.0" left="10.0" right="10.0" top="10.0" />
+    </padding>
+</AnchorPane>
